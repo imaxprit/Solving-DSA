@@ -33,6 +33,17 @@ public class BasicMaths {
         System.out.println("Sum of Digit is " + sum);
     }
 
+    // Product of digits
+    static void productOfDigit(int num) {
+        int prodSum = 1;
+        while (num != 0) {
+            int digit = num % 10;
+            prodSum = prodSum * digit;
+            num = num / 10;
+        }
+        System.out.println("Product is " + prodSum);
+    }
+
     // Reverse a Number
     static void reverseNum(int num) {
         int revNum = 0;
@@ -104,15 +115,16 @@ public class BasicMaths {
 
     public static void main(String[] args) {
         
-        int num = 23;
+        int num = 54;
         System.out.println("Original Number : " + num);
 
         // printDigits(num);
         // countDigits(num);
         // sumOfDigit(num);
+        productOfDigit(num);
         // reverseNum(num);
         // checkPalindrome(num);
         // printEvenOdd(num);
-        isPrimeOrNot(num);
+        // isPrimeOrNot(num);
     }
 }
