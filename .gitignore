@@ -1,0 +1,10 @@
+# Ignore Java compiled files
+
+*.class
+
+# Ignore vs Code Settings 
+.vscode/
+
+# Ignore temporary files
+
+*.log
