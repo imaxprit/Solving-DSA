@@ -112,19 +112,33 @@ public class BasicMaths {
         return true;
     }     
 
+    // Get GCD of a Number
+    static void getGCD(int a, int b) {
+        while (b != 0) {
+            int temp = b;
+            b = a % b;
+            a = temp;
+        }
+        int ans = a;
+        System.out.println("GCD is " + ans);
+    }
+
 
     public static void main(String[] args) {
         
         int num = 54;
-        System.out.println("Original Number : " + num);
+        // System.out.println("Original Number : " + num);
 
         // printDigits(num);
         // countDigits(num);
         // sumOfDigit(num);
-        productOfDigit(num);
+        // productOfDigit(num);
         // reverseNum(num);
         // checkPalindrome(num);
         // printEvenOdd(num);
         // isPrimeOrNot(num);
+
+        getGCD(12, 18);
+
     }
 }
