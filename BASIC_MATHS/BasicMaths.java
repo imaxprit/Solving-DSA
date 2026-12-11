@@ -113,16 +113,53 @@ public class BasicMaths {
     }     
 
     // Get GCD of a Number
-    static void getGCD(int a, int b) {
+    static int getGCD(int a, int b) {
         while (b != 0) {
             int temp = b;
             b = a % b;
             a = temp;
         }
         int ans = a;
-        System.out.println("GCD is " + ans);
+        // System.out.println("GCD is " + ans);
+        return ans;
     }
 
+    // Get LCM of a Number 
+    static int getLCM(int a, int b) {
+        // LCM x HCF = a*b
+        int hcf = getGCD(a, b);;
+        int prod = a * b;
+        int lcm = prod / hcf;
+
+        // System.out.println("LCM is " + lcm);
+        return lcm;
+    }
+
+    // factorial of a Number
+    static void getFactorial(int n) {
+        int fact = 1;
+        for(int i=1; i<=n; i++) {
+            fact = fact * i;
+        }
+        System.out.println("Factorial is " + fact);
+    }
+
+    // Armstrong Number
+    static boolean isArmstrongNum(int num) {
+        int sum = 0;
+        int originalNum = num;
+        while (num != 0) {
+            int digit = num % 10;
+            int cubeDigit = digit*digit*digit;
+            sum = sum + cubeDigit;
+            num = num / 10;
+        }
+        if (sum == originalNum) {
+            return true;
+        } else {
+            return false;
+        }
+    } 
 
     public static void main(String[] args) {
         
@@ -138,7 +175,11 @@ public class BasicMaths {
         // printEvenOdd(num);
         // isPrimeOrNot(num);
 
-        getGCD(12, 18);
+        // getGCD(12, 18);
+        // System.out.println("LCM = " + getLCM(12, 18));
+
+        // getFactorial(5);
+        System.out.println(isArmstrongNum(153));
 
     }
 }
