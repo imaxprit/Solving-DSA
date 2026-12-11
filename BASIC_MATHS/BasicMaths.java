@@ -166,7 +166,7 @@ public class BasicMaths {
         int num = 54;
         // System.out.println("Original Number : " + num);
 
-        // printDigits(num);
+        printDigits(num);
         // countDigits(num);
         // sumOfDigit(num);
         // productOfDigit(num);
@@ -179,7 +179,7 @@ public class BasicMaths {
         // System.out.println("LCM = " + getLCM(12, 18));
 
         // getFactorial(5);
-        System.out.println(isArmstrongNum(153));
+        // System.out.println(isArmstrongNum(153));
 
     }
 }
